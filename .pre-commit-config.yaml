@@ -1,3 +1,5 @@
+default_language_version:
+  node: 24.16.0
 exclude: ^$
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
